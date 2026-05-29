@@ -137,6 +137,10 @@ def make_charts(df):
                        category_orders={"category": cat_order},
                        color_discrete_map=cmap,
                        hover_name="state_name",
+                       labels={
+                           "grid_co2_lb_mwh": "Grid intensity (lb CO2/MWh)",
+                           "ev_co2_lb_mi": "EV operating CO2 (lb/mi)",
+                       },
                        hover_data={"grid_co2_lb_mwh": ":.0f", "ev_co2_lb_mi": ":.3f",
                                    "state": False, "category": False})
     m1.update_layout(font=font, margin=dict(l=0, r=0, t=10, b=0), height=460,
@@ -149,6 +153,7 @@ def make_charts(df):
                        color="ira_dollars_per_ton", scope="usa",
                        color_continuous_scale=["#1D9E75", "#E8B04B", "#C0392B"],
                        hover_name="state_name",
+                       labels={"ira_dollars_per_ton": "IRA cost ($/ton CO2 avoided)"},
                        hover_data={"ira_dollars_per_ton": ":$.0f", "state": False})
     m2.update_layout(font=font, margin=dict(l=0, r=0, t=10, b=0), height=460,
                      coloraxis_colorbar=dict(title="$/ton"),
@@ -157,11 +162,15 @@ def make_charts(df):
 
     # --- Chart 3: adoption vs grid cleanliness ---
     s = df.dropna(subset=["ev_per_1k"]).copy()
+    s["ev_vs_prius"] = s["ev_worse_than_prius"].map(
+        {True: "Dirtier than Prius", False: "Cleaner than Prius"})
     sc = px.scatter(s, x="grid_co2_lb_mwh", y="ev_per_1k", text="state",
-                    color="ev_worse_than_prius",
-                    color_discrete_map={True: red, False: teal},
+                    color="ev_vs_prius",
+                    color_discrete_map={"Dirtier than Prius": red, "Cleaner than Prius": teal},
                     labels={"grid_co2_lb_mwh": "Grid carbon intensity (lb CO2/MWh)",
-                            "ev_per_1k": "EVs per 1,000 residents"})
+                            "ev_per_1k": "EVs per 1,000 residents",
+                            "ev_vs_prius": "EV vs. Prius"},
+                    hover_data={"ev_vs_prius": False})
     sc.update_traces(textposition="top center", textfont_size=9,
                      marker=dict(size=10, line=dict(width=0.5, color="white")))
     sc.update_layout(font=font, showlegend=False, margin=dict(l=10, r=10, t=10, b=10), height=480,

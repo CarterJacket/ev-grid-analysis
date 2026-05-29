@@ -7,7 +7,7 @@ An EV has no tailpipe, so all of its operating emissions happen at the power pla
 ## Findings
 
 1. **The dirty EV paradox.** In 8 states (West Virginia, Wyoming, Kentucky, Indiana, Utah, Missouri, Hawaii, and North Dakota) a new battery-electric car emits *more* operating CO2 per mile than a 52 MPG Toyota Prius hybrid, because those grids are coal-heavy. The breakeven is a grid intensity of about 1,196 lb CO2/MWh.
-2. **The IRA's unequal carbon ROI.** The flat $7,500 federal credit buys wildly different amounts of carbon reduction by state, from about $149 per ton avoided in Vermont to $808 per ton in West Virginia, a 5x spread. The EPA social cost of carbon (~$190/ton) is the benchmark for whether a dollar of abatement is worth it.
+2. **The IRA's unequal carbon ROI.** The IRA's flat $7,500 clean-vehicle credit (in effect 2023 through September 30, 2025, when it was repealed) bought wildly different amounts of carbon reduction by state, from about $149 per ton avoided in Vermont to $808 per ton in West Virginia, a 5x spread. The EPA social cost of carbon (~$190/ton) is the benchmark for whether a dollar of abatement is worth it. The analysis doubles as a blueprint for what a smarter, grid-weighted replacement credit could look like.
 3. **Adoption barely tracks the grid.** EV registrations per 1,000 residents correlate with grid cleanliness at only r = -0.33. Adoption is driven far more by income, incentives, and charging infrastructure than by how clean the local electricity is.
 
 ## Methodology
