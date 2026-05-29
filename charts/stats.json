@@ -1,0 +1,82 @@
+{
+  "n_states": 51,
+  "n_ev_worse_than_prius": 8,
+  "worse_states": [
+    "West Virginia",
+    "Wyoming",
+    "Kentucky",
+    "Indiana",
+    "Utah",
+    "Missouri",
+    "Hawaii",
+    "North Dakota"
+  ],
+  "prius_co2_lb_mi": 0.3767,
+  "avgcar_co2_lb_mi": 0.7535,
+  "cleanest": [
+    {
+      "state_name": "Vermont",
+      "grid_co2_lb_mwh": 35.627,
+      "ev_co2_lb_mi": 0.011222505000000002
+    },
+    {
+      "state_name": "Washington",
+      "grid_co2_lb_mwh": 184.81,
+      "ev_co2_lb_mi": 0.05821515
+    },
+    {
+      "state_name": "Idaho",
+      "grid_co2_lb_mwh": 247.852,
+      "ev_co2_lb_mi": 0.07807338
+    }
+  ],
+  "dirtiest": [
+    {
+      "state_name": "West Virginia",
+      "grid_co2_lb_mwh": 1958.897,
+      "ev_co2_lb_mi": 0.617052555
+    },
+    {
+      "state_name": "Wyoming",
+      "grid_co2_lb_mwh": 1804.487,
+      "ev_co2_lb_mi": 0.568413405
+    },
+    {
+      "state_name": "Kentucky",
+      "grid_co2_lb_mwh": 1720.072,
+      "ev_co2_lb_mi": 0.54182268
+    }
+  ],
+  "ira_best": [
+    {
+      "state_name": "Vermont",
+      "ira_dollars_per_ton": 148.5114565936015
+    },
+    {
+      "state_name": "Washington",
+      "ira_dollars_per_ton": 158.5495470806003
+    },
+    {
+      "state_name": "Idaho",
+      "ira_dollars_per_ton": 163.21133057928398
+    }
+  ],
+  "ira_worst": [
+    {
+      "state_name": "West Virginia",
+      "ira_dollars_per_ton": 808.0919394218673
+    },
+    {
+      "state_name": "Wyoming",
+      "ira_dollars_per_ton": 595.6882565525101
+    },
+    {
+      "state_name": "Kentucky",
+      "ira_dollars_per_ton": 520.8448051614894
+    }
+  ],
+  "ira_min": 149,
+  "ira_max": 808,
+  "natl_avg_pct_better": 64.9,
+  "social_cost_carbon": 190
+}
